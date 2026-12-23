@@ -57,7 +57,5 @@ Here you can find links to sources from where I took all informations. Beside li
 - https://man.freebsd.org/cgi/man.cgi?tuning
 - https://forums.freebsd.org/threads/tuning-7-freebsd-performance-tuning-manual.82944/
 
-# Support
-This project is developed entirely in my free time to support the OPNsense community. If you find my work helpful, consider buying me a coffee. Your support not only motivates me but also allows me to dedicate more time to maintaining and improving this project. Thank you!
 
 <a href="https://www.buymeacoffee.com/nightcom" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
